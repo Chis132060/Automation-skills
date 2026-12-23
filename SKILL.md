@@ -28,12 +28,13 @@ Use this skill to turn a short idea into a polished 9:16 vertical video. Work lo
 8. Never overwrite a liked version. When the user says “save this”, update `MY_STYLE.md`.
 9. Treat reference clips as style references, not material to reproduce verbatim.
 10. Do not imitate a living creator’s identity or copy a video shot-for-shot; reproduce general editing techniques.
+11. When the brief requests a thumbnail, cover, poster, or title card, read `skills/cartoon-reel-thumbnail-style/SKILL.md` and use it as an optional visual branch. Keep its characters, wording, props, and staging original.
 
 ## Standard workflow
 
 ### 1. Interpret the brief
 
-Capture the idea or fact, audience, character and memorable detail, tone, duration, caption language, references, and desired edit intensity.
+Capture the idea or fact, audience, character and memorable detail, tone, duration, caption language, thumbnail/cover requirement, references, and desired edit intensity.
 
 ### 2. Create a fact card
 
@@ -65,6 +66,8 @@ Use explicit timestamps:
 ### 4. Build the scene
 
 Create reusable modules for subject geometry, background depth layers, lights, camera target, animation loop, particles, glow, and depth haze. Use readable names such as `subject`, `cameraRig`, `captionLayer`, and `impactLight`.
+
+If a thumbnail or cover is requested, use the optional cartoon thumbnail skill for the poster concept or image. It is a separate 2D cover-art direction unless the user explicitly asks for the 3D scene to share the same visual language.
 
 ### 5. Apply editing presets
 
@@ -100,7 +103,11 @@ Render a 5-second test before the full Short. Check text legibility, safe margin
 
 Translate feedback into exact changes. For example, “push in slowly at the start” becomes a camera push from 1.00 to 1.06 over 2 seconds; “make the fact hit harder” adds a scale punch, 80–100 ms flash, impact sound, and caption pop.
 
+For thumbnail feedback, translate “make it pop” into concrete changes such as a shorter headline, stronger warm/cool contrast, a larger focal silhouette, or a clearer action. Do not solve it by adding clutter.
+
 ## Deliverables
 
 For each Short, save the scene source, timing plan JSON, audio inputs, render command, final MP4, and `VERSION_NOTES.md`.
+
+When requested, also save the thumbnail/cover prompt or source asset, the exact headline text, and a short composition note.
 

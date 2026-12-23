@@ -1,6 +1,6 @@
 # Automation Skills
 
-A Tideframe-style local skill for generating vertical 3D fact Shorts and applying configurable short-form video edits.
+A Tideframe-style local skill for generating vertical 3D fact Shorts, applying configurable short-form video edits, and optionally creating original cartoon reel thumbnails or cover art.
 
 ## Requirements
 
@@ -36,4 +36,10 @@ Describe the desired edit in plain language. The skill converts it into a timeli
 Default output is a 1080x1920 MP4 with H.264 video, AAC audio, burned-in captions, narration and sound effects when supplied, and safe margins for TikTok, Reels, and Shorts.
 
 See `SKILL.md` for the full workflow.
+
+## Optional thumbnail skill
+
+Use `skills/cartoon-reel-thumbnail-style/SKILL.md` when a Short needs a thumbnail, cover, poster frame, or title card with bold cartoon storytelling. It captures the reference grammar—vertical poster layout, expressive rounded characters, saturated color, thick dark contours, and oversized outlined headlines—without copying the source page, characters, wording, or exact compositions.
+
+For thumbnail-only requests, use the optional skill without forcing the full fact-card and video-render workflow.
 

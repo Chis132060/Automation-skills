@@ -14,6 +14,7 @@ Use this file as the persistent style guide for every Short.
 - Music: low under narration
 - Sound effects: short impact hits on fact reveals
 - Export: H.264 MP4 with AAC audio
+- Thumbnail / cover option: original 9:16 cartoon poster with bold outlined headline, expressive rounded characters, saturated cyan/lime/yellow/orange/red palette, and one clear visual joke
 
 ## Preferred edit language
 
