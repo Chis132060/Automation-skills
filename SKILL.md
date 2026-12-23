@@ -1,6 +1,6 @@
 ---
 name: automation-skills
-description: Create local vertical 3D fact Shorts with Three.js and FFmpeg, using reusable camera, caption, transition, sound, and impact-edit presets.
+description: Create local vertical 3D fact Shorts with Three.js and FFmpeg, using reusable story environments, characters, camera, caption, transition, sound, and impact-edit presets.
 ---
 
 # Automation Skills
@@ -29,12 +29,13 @@ Use this skill to turn a short idea into a polished 9:16 vertical video. Work lo
 9. Treat reference clips as style references, not material to reproduce verbatim.
 10. Do not imitate a living creator’s identity or copy a video shot-for-shot; reproduce general editing techniques.
 11. When the brief requests a thumbnail, cover, poster, or title card, read `skills/cartoon-reel-thumbnail-style/SKILL.md` and use it as an optional visual branch. Keep its characters, wording, props, and staging original.
+12. When the brief needs a story setting, character, prop, or environment, read `skills/3d-story-rendering/SKILL.md` before building the scene.
 
 ## Standard workflow
 
 ### 1. Interpret the brief
 
-Capture the idea or fact, audience, character and memorable detail, tone, duration, caption language, thumbnail/cover requirement, references, and desired edit intensity.
+Capture the idea or fact, audience, character and memorable detail, tone, duration, caption language, 3D setting, character and prop requirements, thumbnail/cover requirement, references, and desired edit intensity.
 
 ### 2. Create a fact card
 
@@ -68,6 +69,8 @@ Use explicit timestamps:
 Create reusable modules for subject geometry, background depth layers, lights, camera target, animation loop, particles, glow, and depth haze. Use readable names such as `subject`, `cameraRig`, `captionLayer`, and `impactLight`.
 
 If a thumbnail or cover is requested, use the optional cartoon thumbnail skill for the poster concept or image. It is a separate 2D cover-art direction unless the user explicitly asks for the 3D scene to share the same visual language.
+
+If the story needs a setting, character, or prop, use the 3D story-rendering skill to create a scene brief and asset manifest first. Build reusable `THREE.Group` assets with stable names, clear silhouettes, simple materials, and explicit pose or prop-state hooks.
 
 ### 5. Apply editing presets
 
@@ -105,9 +108,13 @@ Translate feedback into exact changes. For example, “push in slowly at the sta
 
 For thumbnail feedback, translate “make it pop” into concrete changes such as a shorter headline, stronger warm/cool contrast, a larger focal silhouette, or a clearer action. Do not solve it by adding clutter.
 
+For 3D feedback, map the change to a scene layer—setting, character, prop, camera, lighting, or animation—so revisions do not unintentionally rewrite the rest of the Short.
+
 ## Deliverables
 
 For each Short, save the scene source, timing plan JSON, audio inputs, render command, final MP4, and `VERSION_NOTES.md`.
 
 When requested, also save the thumbnail/cover prompt or source asset, the exact headline text, and a short composition note.
+
+For 3D story builds, also save the scene brief, asset manifest, camera plan, and render notes.
 

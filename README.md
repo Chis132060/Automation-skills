@@ -1,6 +1,6 @@
 # Automation Skills
 
-A Tideframe-style local skill for generating vertical 3D fact Shorts, applying configurable short-form video edits, and optionally creating original cartoon reel thumbnails or cover art.
+A Tideframe-style local skill for generating vertical 3D fact Shorts, building reusable story settings and characters, applying configurable short-form video edits, and optionally creating original cartoon reel thumbnails or cover art.
 
 ## Requirements
 
@@ -36,6 +36,10 @@ Describe the desired edit in plain language. The skill converts it into a timeli
 Default output is a 1080x1920 MP4 with H.264 video, AAC audio, burned-in captions, narration and sound effects when supplied, and safe margins for TikTok, Reels, and Shorts.
 
 See `SKILL.md` for the full workflow.
+
+## 3D story-rendering skill
+
+Use `skills/3d-story-rendering/SKILL.md` when a Short needs a 3D setting, character, prop, environment, camera sequence, lighting setup, or render-ready scene plan. It extends the existing Three.js workflow with reusable scene briefs, asset manifests, character and prop hooks, story-driven animation, and 5-second render validation.
 
 ## Optional thumbnail skill
 
